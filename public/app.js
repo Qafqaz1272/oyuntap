@@ -2254,7 +2254,7 @@ async function init() {
     renderRoute();
     finishIntro();
   } catch (error) {
-    app.innerHTML = `<main class="boot-screen boot-error"><span class="brand-mark">G</span><p>${esc(t("loadingError"))}</p><small>${esc(localizedError(error.message))}</small><a class="button button-secondary" href="${esc(location.href)}">↻</a></main>`;
+    app.innerHTML = `<main class="boot-screen boot-error"><img class="brand-icon" src="/images/oyuntap-favicon.png" alt=""><p>${esc(t("loadingError"))}</p><small>${esc(localizedError(error.message))}</small><a class="button button-secondary" href="${esc(location.href)}">↻</a></main>`;
     finishIntro();
   }
 }

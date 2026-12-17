@@ -14,6 +14,11 @@ async function check(path, expectedStatus) {
   await check("/api/store", 200);
   const home = await check("/az", 200);
   if (!home.includes('hreflang="x-default"')) throw new Error("/az is missing its x-default alternate");
+  if (!home.includes('href="/images/oyuntap-favicon.png?v=2"')) throw new Error("/az is missing the refreshed OyunTap gamepad favicon");
+  if (home.includes('class="brand-mark">G</span>')) throw new Error("/az still contains the old G brand mark");
+  await check("/images/oyuntap-favicon.png", 200);
+  const appScript = await check("/app.js", 200);
+  if (appScript.includes('class="brand-mark">G</span>')) throw new Error("/app.js still contains the old G brand mark");
   for (const [path, title] of [
     ["/az/news", "Xəbərlər, bələdçilər və icmallar"],
     ["/en/news", "News, guides, and reviews"],
