@@ -14,8 +14,11 @@ async function check(path, expectedStatus) {
   await check("/api/store", 200);
   const home = await check("/az", 200);
   if (!home.includes('hreflang="x-default"')) throw new Error("/az is missing its x-default alternate");
+  if (!home.includes("adsbygoogle.js?client=ca-pub-1414063384359194")) throw new Error("/az is missing the AdSense script");
   if (!home.includes('href="/images/oyuntap-favicon.png?v=2"')) throw new Error("/az is missing the refreshed OyunTap gamepad favicon");
   if (home.includes('class="brand-mark">G</span>')) throw new Error("/az still contains the old G brand mark");
+  const adsTxt = await check("/ads.txt", 200);
+  if (!adsTxt.includes("google.com, pub-1414063384359194, DIRECT, f08c47fec0942fa0")) throw new Error("/ads.txt is missing the configured AdSense publisher");
   await check("/images/oyuntap-favicon.png", 200);
   const appScript = await check("/app.js", 200);
   if (appScript.includes('class="brand-mark">G</span>')) throw new Error("/app.js still contains the old G brand mark");

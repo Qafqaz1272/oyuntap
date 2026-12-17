@@ -10,7 +10,7 @@ require("dotenv").config({ path: path.join(ROOT, ".env") });
 const PORT = Number(process.env.PORT || 3000);
 const IS_VERCEL = process.env.VERCEL === "1" || Boolean(process.env.VERCEL_ENV);
 const APP_URL = String(process.env.APP_URL || "").trim().replace(/\/+$/, "");
-const ADSENSE_PUBLISHER_ID = String(process.env.ADSENSE_PUBLISHER_ID || "").trim();
+const ADSENSE_PUBLISHER_ID = String(process.env.ADSENSE_PUBLISHER_ID || "ca-pub-1414063384359194").trim();
 const ADSENSE_PUBLISHER_ID_PATTERN = /^ca-pub-\d{16}$/;
 const locales = ["az", "en", "ru", "tr"];
 const genreLabels = {

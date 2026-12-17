@@ -41,7 +41,7 @@ Set `PORT` to change the listening port. Set `APP_URL` to the public canonical o
 ## SEO, trust pages, and advertising
 
 - Set `APP_URL` to the exact HTTPS domain that will serve the site. Canonical URLs, `robots.txt`, and the generated image sitemap use this origin in production.
-- Set `ADSENSE_PUBLISHER_ID` to your approved `ca-pub-...` ID to load Google AdSense Auto Ads and show reserved ad placements. The server validates the ID and generates the matching `/ads.txt` record. The placeholder record is not a production publisher record; replace it by configuring the real ID before launch.
+- The default `ADSENSE_PUBLISHER_ID` is `ca-pub-1414063384359194`; the server validates it, adds the AdSense script to public pages, and generates the matching `/ads.txt` record. Set the environment variable only when overriding this publisher ID.
 - Configure and test a Google-certified consent management platform in AdSense where required for your visitors' regions (including the EEA, UK, and Switzerland) before enabling personalized advertising.
 - Set `CONTACT_EMAIL` or save a contact email in Admin > Site settings. The contact form validates fields and opens the visitor's email application; it does not transmit or store messages on the server.
 - Localized About, Contact, Privacy Policy, Terms, DMCA/Copyright, and Cookie Policy pages are linked in the footer. Review their wording for your actual vendors, jurisdiction, consent requirements, and copyright process before publishing.
