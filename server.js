@@ -1,5 +1,3 @@
-require("dotenv").config();
-
 const crypto = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
@@ -8,6 +6,7 @@ const multer = require("multer");
 const { createClient } = require("@supabase/supabase-js");
 
 const ROOT = __dirname;
+require("dotenv").config({ path: path.join(ROOT, ".env") });
 const PORT = Number(process.env.PORT || 3000);
 const IS_VERCEL = process.env.VERCEL === "1" || Boolean(process.env.VERCEL_ENV);
 const APP_URL = String(process.env.APP_URL || "").trim().replace(/\/+$/, "");
