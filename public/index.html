@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="theme-color" content="#090a0f">
+    <meta name="description" content="OyunTap — oyun kataloqu, platforma seçimi, oyunçu rəyləri və bələdçilər.">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="OyunTap">
+    <meta property="og:title" content="OyunTap — yeni oyunun səni gözləyir">
+    <meta property="og:description" content="Oyun kataloqunu gözdən keçir, platformanı seç, oyunçu rəylərini və bələdçiləri oxu.">
+    <meta property="og:image" content="">
+    <meta property="og:url" content="">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OyunTap — yeni oyunun səni gözləyir">
+    <meta name="twitter:description" content="Oyun kataloqunu gözdən keçir, platformanı seç, oyunçu rəylərini və bələdçiləri oxu.">
+    <meta name="twitter:image" content="">
+    <link rel="canonical" href="">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23734cff'/%3E%3Cpath d='M43 20a18 18 0 1 0 4 21H31v-9h27v6A27 27 0 1 1 52 16z' fill='white'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://shared.akamai.steamstatic.com" crossorigin>
+    <link rel="stylesheet" href="/styles.css">
+    <title>OyunTap — yeni oyunun səni gözləyir</title>
+    <!-- Set ADSENSE_PUBLISHER_ID in the server environment to enable Google AdSense Auto Ads. -->
+  </head>
+  <body>
+    <div id="intro-splash" class="intro-splash" aria-hidden="true">
+      <div class="intro-logo">
+        <svg class="intro-gamepad" viewBox="0 0 280 180" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="intro-controller-gradient" gradientUnits="userSpaceOnUse" x1="35" y1="35" x2="245" y2="145">
+              <stop offset="0%" stop-color="#8b48ff"></stop>
+              <stop offset="48%" stop-color="#536ef2"></stop>
+              <stop offset="100%" stop-color="#1bc6de"></stop>
+            </linearGradient>
+          </defs>
+          <path class="intro-controller-outline" fill="none" stroke="url(#intro-controller-gradient)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="M106 36c-10-8-20-10-32-8-20 4-30 30-36 66-6 32 0 54 18 54 14 0 20-14 30-22 8 6 22 8 32-1 8-6 14-7 22-7s14 1 22 7c10 9 24 7 32 1 10 8 16 22 30 22 18 0 24-22 18-54-6-36-16-62-36-66-12-2-22 0-32 8Z"></path>
+          <path class="intro-touchpad" fill="url(#intro-controller-gradient)" d="M102 32h76l-9 19q-2 5-9 5h-40q-7 0-9-5Z"></path>
+          <g class="intro-dpad" fill="#fff">
+            <rect x="63" y="69" width="30" height="10" rx="3"></rect>
+            <rect x="73" y="59" width="10" height="30" rx="3"></rect>
+          </g>
+          <g class="intro-up-arrow" fill="none" stroke="url(#intro-controller-gradient)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="140" y1="98" x2="140" y2="70"></line>
+            <polyline points="129,80 140,68 151,80"></polyline>
+          </g>
+          <circle class="intro-stick intro-stick-left" cx="108" cy="108" r="10.5" fill="url(#intro-controller-gradient)"></circle>
+          <circle class="intro-stick intro-stick-right" cx="172" cy="108" r="10.5" fill="url(#intro-controller-gradient)"></circle>
+          <circle class="intro-controller-button intro-button-one" cx="202" cy="61" r="5.2" fill="url(#intro-controller-gradient)"></circle>
+          <circle class="intro-controller-button intro-button-two" cx="215" cy="74" r="5.2" fill="url(#intro-controller-gradient)"></circle>
+          <circle class="intro-controller-button intro-button-three" cx="202" cy="87" r="5.2" fill="url(#intro-controller-gradient)"></circle>
+          <circle class="intro-controller-button intro-button-four" cx="189" cy="74" r="5.2" fill="url(#intro-controller-gradient)"></circle>
+        </svg>
+        <div class="intro-brand-title"><span class="intro-word-oyun">Oyun</span><span class="intro-word-tap">Tap</span></div>
+        <span class="intro-subtitle">OYUN DÜNYANI KƏŞF ET</span>
+      </div>
+    </div>
+    <div id="app">
+      <div class="boot-screen" aria-label="OyunTap yüklənir">
+        <span class="brand-mark">G</span>
+        <span class="loader"></span>
+      </div>
+    </div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
